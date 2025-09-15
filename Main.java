@@ -7,7 +7,7 @@ class Main {
   // program begins.  
 
   void init(){
-   System.out.println("Hi");
+   System.out.println("E elena");
 
   Print your full name
   Print your full name with your full address
